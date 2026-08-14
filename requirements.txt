@@ -1,0 +1,13 @@
+fastmcp>=0.2.0
+pydantic>=2.6
+duckdb>=0.10
+yfinance>=0.2.37
+httpx>=0.27
+python-dotenv>=1.0
+numpy>=1.26
+pandas>=2.2
+pytest>=8.0
+pytest-asyncio>=0.23
+
+# Optional: only needed if you set RATE_LIMIT_MODE=redis in .env
+# redis>=5.0
